@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ace Maple, LLC | Home Maintenance &amp; Repair in King County</title>
+<meta name="description" content="Ace Maple, LLC provides home maintenance, repair, carpentry, painting, pressure washing, and junk removal across King County. Clear communication, on-time work, fair prices.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FFFFFF; --ink:#141414; --muted:#505050; --red:#C8341F; --line:#D8D8D8;
+  --head:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Source Sans 3","Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.6 var(--body)}
+a{color:var(--red)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.ruler{height:14px;background:
+  repeating-linear-gradient(90deg,var(--ink) 0 1.5px,transparent 1.5px 12px) bottom/100% 14px no-repeat,
+  repeating-linear-gradient(90deg,var(--ink) 0 1.5px,transparent 1.5px 60px) bottom/100% 14px no-repeat;
+  -webkit-mask:linear-gradient(#000,#000);opacity:.55}
+.ruler{background:
+  repeating-linear-gradient(90deg,var(--ink) 0 1.5px,transparent 1.5px 12px) left bottom/100% 7px no-repeat,
+  repeating-linear-gradient(90deg,var(--ink) 0 1.5px,transparent 1.5px 60px) left bottom/100% 14px no-repeat}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px;gap:16px}
+.logo{display:block;line-height:0}
+.logo img{height:96px;width:auto;display:block}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--red);text-decoration:underline}
+.hero{padding:72px 0 56px}
+h1{font:700 clamp(2.4rem,6.5vw,4.6rem)/1.02 var(--head);letter-spacing:-.02em;margin:0 0 24px;max-width:15ch}
+.lede{font-size:1.3rem;max-width:34em;color:var(--muted);margin:0 0 32px}
+.btn{display:inline-block;background:var(--red);color:#fff;font:600 1.05rem var(--body);padding:14px 26px;border-radius:4px;text-decoration:none}
+.btn:hover{background:#9E2616}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:10px}
+.btn.alt:hover{background:var(--ink);color:#fff}
+section{padding:64px 0}
+h2{font:700 clamp(1.7rem,4vw,2.4rem)/1.1 var(--head);margin:0 0 32px;letter-spacing:-.01em}
+.services>div{display:grid;grid-template-columns:minmax(150px,240px) 1fr;gap:12px 40px;padding:26px 0;border-top:2px solid var(--ink)}
+.services>div:last-child{border-bottom:2px solid var(--ink)}
+.services h3{font:700 1.5rem var(--head);margin:0}
+.services p{margin:0;max-width:38em}
+.promise{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:36px}
+.promise h3{font:700 1.25rem var(--head);margin:0 0 8px;color:var(--red)}
+.promise p{margin:0;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;grid-auto-flow:dense;align-items:start}
+.gallery figure{margin:0}
+.gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px;background:#e8e8e8}
+.gallery .natural img{aspect-ratio:auto}
+.gallery figcaption{font-weight:600;font-size:.98rem;padding:8px 2px 0}
+.gallery .ba{grid-column:span 2}
+.gallery .ba.tall img{aspect-ratio:3/4}
+.gallery.collapsed .more{display:none}
+.more-wrap{text-align:center;margin:28px 0 0}
+.more-wrap .btn{margin:0;cursor:pointer}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pair>div{position:relative}
+.pair span{position:absolute;left:8px;top:8px;background:var(--ink);color:#fff;font:600 .8rem var(--body);padding:3px 9px;border-radius:3px;letter-spacing:.03em}
+.pair>div:last-child span{background:var(--red)}
+@media (max-width:820px){.gallery{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.gallery{grid-template-columns:1fr}.gallery .ba{grid-column:auto}}
+.work{display:grid;grid-template-columns:1fr minmax(0,500px);gap:40px;align-items:start}
+.work p{color:var(--muted);max-width:30em;margin:0 0 24px}
+.fbnote{font-size:.95rem;margin:16px 0 0!important}
+.fb{border:2px solid var(--ink);border-radius:4px;overflow:hidden;line-height:0;max-width:100%}
+.fb iframe{border:0;width:100%;max-width:500px;height:1000px}
+@media (max-width:820px){.work{grid-template-columns:1fr}}
+.contact{background:var(--ink);color:#fff}
+.contact h2{color:#fff}
+.contact p{max-width:34em;color:#D3DADD}
+.contact a{color:#FF8A75}
+.contact a.btn{color:#fff}
+.contact a.btn.alt{border-color:#fff}
+.contact a.btn.alt:hover{background:#fff;color:var(--ink)}
+.contact .actions{margin:24px 0 0;display:flex;gap:12px;flex-wrap:wrap}
+.contact .actions .btn{margin:0}
+.contact .big{font:700 1.6rem var(--head);margin:6px 0}
+footer{padding:32px 0;font-size:.95rem;color:var(--muted)}
+footer .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{height:84px;width:auto;display:block}
+@media (max-width:640px){
+  .services>div{grid-template-columns:1fr}
+  .btn.alt{margin:12px 0 0}
+  .hero{padding-top:48px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="logo.jpg" alt="Ace Maple, LLC: Home Maintenance and Repair" width="160" height="96"></a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#work">Facebook</a>
+      <a href="#gallery">Our work</a>
+      <a href="#approach">Our approach</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<div class="ruler" aria-hidden="true"></div>
+
+<main id="top">
+  <div class="wrap hero">
+    <h1>Home maintenance and repair done right.</h1>
+    <p class="lede">Ace Maple serves homeowners across King County with careful carpentry, painting, and repair work that improves how your space functions and how it looks.</p>
+    <a class="btn" href="#contact">Request an estimate</a>
+    <a class="btn alt" href="#services">See our services</a>
+  </div>
+
+  <section id="services" class="wrap">
+    <h2>What we do</h2>
+    <div class="services">
+      <div>
+        <h3>Home maintenance &amp; repair</h3>
+        <p>Doors, locks, hardware, trim, and the everyday fixes that keep your home working and looking good.</p>
+      </div>
+      <div>
+        <h3>Carpentry &amp; painting</h3>
+        <p>Shelving, fences, railings, flooring, and custom builds, plus interior and exterior painting with proper prep.</p>
+      </div>
+      <div>
+        <h3>Pressure washing</h3>
+        <p>Driveways, walkways, decks, and fences cleaned of moss, algae, and grime.</p>
+      </div>
+      <div>
+        <h3>Junk removal &amp; cleanouts</h3>
+        <p>Storage units, garages, and yards cleared out and hauled away.</p>
+      </div>
+      <div>
+        <h3>And more</h3>
+        <p>Lighting, installations, and other projects around the house. If you don&rsquo;t see it here, just ask.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="wrap">
+    <div class="work">
+      <div>
+        <h2>Latest from Facebook</h2>
+        <p>Our latest job photos and updates, straight from our Facebook page.</p>
+        <a class="btn" href="https://www.facebook.com/AceMapleLLC" target="_blank" rel="noopener">See more on Facebook</a>
+        <p class="fbnote">Feed not showing? Tap the button to see our posts and photos on Facebook.</p>
+      </div>
+      <div class="fb">
+        <iframe title="Ace Maple, LLC on Facebook" loading="lazy"
+          src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FAceMapleLLC&amp;tabs=timeline&amp;width=500&amp;height=1000&amp;small_header=true&amp;adapt_container_width=true&amp;hide_cover=true&amp;show_facepile=false"
+          scrolling="no" allow="encrypted-media; picture-in-picture; web-share"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="wrap">
+    <h2>Our work</h2>
+    <div class="gallery">
+      <figure class="natural"><a href="photos/shelves.jpg" target="_blank" rel="noopener"><img src="photos/shelves.jpg" alt="Closet before and after, with new dark-stained floating shelves" loading="lazy"></a><figcaption>Custom closet shelving</figcaption></figure>
+      <figure class="ba"><div class="pair"><div><a href="photos/deck-before.jpg" target="_blank" rel="noopener"><img src="photos/deck-before.jpg" alt="Before: Porch deck surface" loading="lazy"></a><span>Before</span></div><div><a href="photos/deck-after.jpg" target="_blank" rel="noopener"><img src="photos/deck-after.jpg" alt="After: Porch deck surface" loading="lazy"></a><span>After</span></div></div><figcaption>Deck resurfaced</figcaption></figure>
+      <figure class="ba"><div class="pair"><div><a href="photos/lock-before.jpg" target="_blank" rel="noopener"><img src="photos/lock-before.jpg" alt="Before: Exterior door lock" loading="lazy"></a><span>Before</span></div><div><a href="photos/lock-after.jpg" target="_blank" rel="noopener"><img src="photos/lock-after.jpg" alt="After: Exterior door lock" loading="lazy"></a><span>After</span></div></div><figcaption>Keypad entry lock installed</figcaption></figure>
+      <figure class="ba"><div class="pair"><div><a href="photos/stairs-before.jpg" target="_blank" rel="noopener"><img src="photos/stairs-before.jpg" alt="Before: Open gap beside a staircase" loading="lazy"></a><span>Before</span></div><div><a href="photos/stairs-after.jpg" target="_blank" rel="noopener"><img src="photos/stairs-after.jpg" alt="After: Open gap beside a staircase" loading="lazy"></a><span>After</span></div></div><figcaption>Open stair gap closed with lattice</figcaption></figure>
+      <figure class="ba"><div class="pair"><div><a href="photos/trim-before.jpg" target="_blank" rel="noopener"><img src="photos/trim-before.jpg" alt="Before: Window trim" loading="lazy"></a><span>Before</span></div><div><a href="photos/trim-after.jpg" target="_blank" rel="noopener"><img src="photos/trim-after.jpg" alt="After: Window trim" loading="lazy"></a><span>After</span></div></div><figcaption>Rotted window trim repaired</figcaption></figure>
+      <figure class="ba"><div class="pair"><div><a href="photos/walkway-before.jpg" target="_blank" rel="noopener"><img src="photos/walkway-before.jpg" alt="Before: Side-yard walkway" loading="lazy"></a><span>Before</span></div><div><a href="photos/walkway-after.jpg" target="_blank" rel="noopener"><img src="photos/walkway-after.jpg" alt="After: Side-yard walkway" loading="lazy"></a><span>After</span></div></div><figcaption>Walkway cleaned</figcaption></figure>
+      <figure class=""><a href="photos/patio-night.jpg" target="_blank" rel="noopener"><img src="photos/patio-night.jpg" alt="Covered patio at night with string lights, outdoor chairs and a stone fireplace" loading="lazy"></a><figcaption>Patio string lights</figcaption></figure>
+      <figure class=""><a href="photos/lights.jpg" target="_blank" rel="noopener"><img src="photos/lights.jpg" alt="House roofline with multicolor LED string lights at night" loading="lazy"></a><figcaption>Roofline lighting</figcaption></figure>
+      <figure class=""><a href="photos/soffit-lights.jpg" target="_blank" rel="noopener"><img src="photos/soffit-lights.jpg" alt="Soffit lights glowing along the eave of a house at dusk" loading="lazy"></a><figcaption>Soffit lighting</figcaption></figure>
+      <figure class="natural"><a href="photos/mailbox.jpg" target="_blank" rel="noopener"><img src="photos/mailbox.jpg" alt="Rusty mailbox before and refreshed black mailbox after" loading="lazy"></a><figcaption>Mailbox refreshed</figcaption></figure>
+      <figure class="ba"><div class="pair"><div><a href="photos/vent-before.jpg" target="_blank" rel="noopener"><img src="photos/vent-before.jpg" alt="Before: Eave vent" loading="lazy"></a><span>Before</span></div><div><a href="photos/vent-after.jpg" target="_blank" rel="noopener"><img src="photos/vent-after.jpg" alt="After: Eave vent" loading="lazy"></a><span>After</span></div></div><figcaption>Damaged vent screen replaced</figcaption></figure>
+      <figure class=""><a href="photos/ac-screen.jpg" target="_blank" rel="noopener"><img src="photos/ac-screen.jpg" alt="Cedar slat screen built around an outdoor air conditioning unit" loading="lazy"></a><figcaption>Cedar screen for outdoor unit</figcaption></figure>
+      <figure class="ba tall"><div class="pair"><div><a href="photos/storage-before.jpg" target="_blank" rel="noopener"><img src="photos/storage-before.jpg" alt="Before: storage unit filled with belongings" loading="lazy"></a><span>Before</span></div><div><a href="photos/storage-after.jpg" target="_blank" rel="noopener"><img src="photos/storage-after.jpg" alt="After: storage unit cleared out" loading="lazy"></a><span>After</span></div></div><figcaption>Storage unit cleanout</figcaption></figure>
+      <figure class="natural more"><a href="photos/driveway-moss.jpg" target="_blank" rel="noopener"><img src="photos/driveway-moss.jpg" alt="Mossy driveway before and clean driveway after pressure washing" loading="lazy"></a><figcaption>Driveway pressure washed</figcaption></figure>
+      <figure class="natural more"><a href="photos/doorknob.jpg" target="_blank" rel="noopener"><img src="photos/doorknob.jpg" alt="Worn door knob before and new knob after" loading="lazy"></a><figcaption>Door knob replaced</figcaption></figure>
+      <figure class="natural more"><a href="photos/doorpull.jpg" target="_blank" rel="noopener"><img src="photos/doorpull.jpg" alt="Door with empty screw holes before and new pull handle after" loading="lazy"></a><figcaption>Door pull handle installed</figcaption></figure>
+      <figure class="more"><a href="photos/garage-rack.jpg" target="_blank" rel="noopener"><img src="photos/garage-rack.jpg" alt="Overhead storage rack installed in a garage" loading="lazy"></a><figcaption>Overhead garage storage</figcaption></figure>
+      <figure class="more"><a href="photos/split-rail-fence.jpg" target="_blank" rel="noopener"><img src="photos/split-rail-fence.jpg" alt="New wood split-rail fence beside a gravel path" loading="lazy"></a><figcaption>Split-rail fence</figcaption></figure>
+      <figure class="ba more"><div class="pair"><div><a href="photos/toilet-before.jpg" target="_blank" rel="noopener"><img src="photos/toilet-before.jpg" alt="Before: Toilet base" loading="lazy"></a><span>Before</span></div><div><a href="photos/toilet-after.jpg" target="_blank" rel="noopener"><img src="photos/toilet-after.jpg" alt="After: Toilet base" loading="lazy"></a><span>After</span></div></div><figcaption>Toilet base re-caulked</figcaption></figure>
+      <figure class="more"><a href="photos/flooring.jpg" target="_blank" rel="noopener"><img src="photos/flooring.jpg" alt="New plank flooring in a small room" loading="lazy"></a><figcaption>Plank flooring</figcaption></figure>
+      <figure class="more"><a href="photos/painting.jpg" target="_blank" rel="noopener"><img src="photos/painting.jpg" alt="Painter rolling exterior siding with the house masked below" loading="lazy"></a><figcaption>Exterior painting</figcaption></figure>
+      <figure class="more"><a href="photos/railing.jpg" target="_blank" rel="noopener"><img src="photos/railing.jpg" alt="Black pipe railing mounted on cedar posts beside a gravel path" loading="lazy"></a><figcaption>Pipe railing on cedar posts</figcaption></figure>
+      <figure class="more"><a href="photos/pergola.jpg" target="_blank" rel="noopener"><img src="photos/pergola.jpg" alt="Dark pergola over a deck with outdoor seating" loading="lazy"></a><figcaption>Deck and pergola</figcaption></figure>
+      <figure class="ba tall more"><div class="pair"><div><a href="photos/fence-before.jpg" target="_blank" rel="noopener"><img src="photos/fence-before.jpg" alt="Before: white vinyl rail fence covered in moss and algae" loading="lazy"></a><span>Before</span></div><div><a href="photos/fence-after.jpg" target="_blank" rel="noopener"><img src="photos/fence-after.jpg" alt="After: clean white vinyl rail fence" loading="lazy"></a><span>After</span></div></div><figcaption>Vinyl fence cleaned</figcaption></figure>
+      <figure class="more"><a href="photos/patio-lights-ceiling.jpg" target="_blank" rel="noopener"><img src="photos/patio-lights-ceiling.jpg" alt="String lights hung along a white covered-patio ceiling" loading="lazy"></a><figcaption>String light installation</figcaption></figure>
+    </div>
+    <p class="more-wrap"><button type="button" id="moreBtn" class="btn alt" hidden>Show more photos</button></p>
+  </section>
+
+  <section id="approach" class="wrap">
+    <h2>How we work</h2>
+    <div class="promise">
+      <div>
+        <h3>Clear communication</h3>
+        <p>You know the scope, the price, and the schedule before we start, and we keep you updated until we finish.</p>
+      </div>
+      <div>
+        <h3>Finished on time</h3>
+        <p>We plan each project carefully and respect your time, so the job wraps up when we said it would.</p>
+      </div>
+      <div>
+        <h3>Fair, practical pricing</h3>
+        <p>We look for cost-effective solutions that solve the problem without unnecessary extras.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Tell us what needs fixing</h2>
+      <p>Call, text, or send us a Facebook message to talk through your maintenance and repair needs. We serve King County.</p>
+      <p class="big"><a href="tel:+12532374677">(253) 237-4677</a></p>
+      <p class="actions">
+        <a class="btn" href="tel:+12532374677">Call</a>
+        <a class="btn alt" href="sms:+12532374677">Text</a>
+        <a class="btn alt" href="https://m.me/AceMapleLLC" target="_blank" rel="noopener">Facebook message</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><img src="logo.jpg" alt="Ace Maple, LLC logo" width="140" height="84"><span>&copy; <span id="yr">2026</span> Ace Maple, LLC. Serving King County. GC #ACEMAML765BZ</span></div>
+</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();
+(function(){var g=document.querySelector('.gallery'),b=document.getElementById('moreBtn');
+if(!g||!b||!g.querySelector('.more'))return;g.classList.add('collapsed');b.hidden=false;
+b.addEventListener('click',function(){g.classList.remove('collapsed');b.hidden=true})})();</script>
+</body>
+</html>
