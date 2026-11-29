@@ -42,6 +42,11 @@ h1{font:700 clamp(2.4rem,6.5vw,4.6rem)/1.02 var(--head);letter-spacing:-.02em;ma
 .btn:hover{background:#9E2616}
 .btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:10px}
 .btn.alt:hover{background:var(--ink);color:#fff}
+.hero-band{background:var(--ink);color:#fff}
+.hero-band h1{color:#fff}
+.hero-band .lede{color:#D3DADD}
+.hero-band .btn.alt{color:#fff;border-color:#fff}
+.hero-band .btn.alt:hover{background:#fff;color:var(--ink)}
 section{padding:64px 0}
 h2{font:700 clamp(1.7rem,4vw,2.4rem)/1.1 var(--head);margin:0 0 32px;letter-spacing:-.01em}
 .services>div{display:grid;grid-template-columns:minmax(150px,240px) 1fr;gap:12px 40px;padding:26px 0;border-top:2px solid var(--ink)}
@@ -110,11 +115,13 @@ footer img{height:84px;width:auto;display:block}
 <div class="ruler" aria-hidden="true"></div>
 
 <main id="top">
+  <div class="hero-band">
   <div class="wrap hero">
     <h1>Home maintenance and repair done right.</h1>
     <p class="lede">Ace Maple serves homeowners across King County with careful carpentry, painting, and repair work that improves how your space functions and how it looks.</p>
     <a class="btn" href="#contact">Request an estimate</a>
     <a class="btn alt" href="#services">See our services</a>
+  </div>
   </div>
 
   <section id="services" class="wrap">
